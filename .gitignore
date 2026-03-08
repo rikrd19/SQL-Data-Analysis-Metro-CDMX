@@ -1,0 +1,16 @@
+# Datos de MariaDB (Docker)
+mariadb_data/
+
+# Archivos de respaldo y directorios de backup
+backups_mariadbSQL/
+*.sql
+
+# EXCEPCIÓN: Queremos subir el script original del curso
+!baseDatos_lineas_trenes.sql # Mantener el archivo original del curso si es necesario
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
