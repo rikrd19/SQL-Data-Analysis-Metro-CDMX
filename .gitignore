@@ -3,10 +3,10 @@ mariadb_data/
 
 # Archivos de respaldo y directorios de backup
 backups_mariadbSQL/
-*.sql
+respaldo_metro_cdmx.sql
 
-# EXCEPCIÓN: Queremos subir el script original del curso
-!baseDatos_lineas_trenes.sql # Mantener el archivo original del curso si es necesario
+# NO ignoramos *.sql para que tus ejercicios se suban a GitHub
+# (Si quieres ignorar un .sql específico, pon su nombre aquí arriba)
 
 # Archivos del sistema
 .DS_Store
